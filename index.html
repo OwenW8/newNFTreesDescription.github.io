@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFTrees Project Overview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d1b2a;
+            color: #e0e1dd;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: #1b263b;
+            padding: 20px;
+            text-align: center;
+            color: #e0e1dd;
+        }
+        h1, h2 {
+            color: #e0e1dd;
+        }
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        .section {
+            background: #1b263b;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        .member {
+            background: #415a77;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 6px;
+        }
+        footer {
+            background: #1b263b;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NFTrees — Project Overview</h1>
+    <p>A full-stack e-commerce application for purchasing custom holiday NFTs & ornaments</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>💡 Project Summary</h2>
+        <p>
+            NFTrees is a Django-based web application that allows customers to browse, customize,
+            and purchase virtual tree ornaments. Admins and drivers have their own role-based
+            capabilities, including product management, delivery functionality, and secure driver
+            authentication.  
+        </p>
+        <p>
+            This static GitHub Pages website exists to document the project, outline its features,
+            and acknowledge each team member’s contributions.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🌲 Core Functionality</h2>
+        <ul>
+            <li>Customers can filter products and view only the trees/ornaments they are interested in.</li>
+            <li>Customers can browse available products on the homepage and make purchasing decisions.</li>
+            <li>Signed-in customers can leave product reviews to help future buyers.</li>
+            <li>Customers can add items to their cart, update quantities, and complete checkout.</li>
+            <li>Admin users can add/delete products directly from the website without using Django Admin.</li>
+            <li>Admins can delete orders to prevent unnecessary driver delivery attempts.</li>
+            <li>Drivers receive automatically generated passwords upon creation.</li>
+            <li>Driver authentication functionality allows drivers to log in and manage deliveries.</li>
+            <li>Implementation of basic payment research/prep for checkout flow.</li>
+            <li>Image downloading and authentication flow implemented for secure access.</li>
+            <li>Icons, navigation updates, and UI styling improvements across the platform.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🗂 Sprint Progress (from Trello Board)</h2>
+
+        <h3>Sprint 1 Completed</h3>
+        <ul>
+            <li>Base app created</li>
+            <li>Templates implemented</li>
+            <li>Debug toolbar installation</li>
+            <li>Base.html layout created</li>
+        </ul>
+
+        <h3>Sprint 2 Completed</h3>
+        <ul>
+            <li>User authentication system created</li>
+            <li>Landing page converted to dynamic product page</li>
+            <li>Shopping cart functionality added</li>
+            <li>Product filtering implemented</li>
+            <li>Cart icon and quantity updates added</li>
+            <li>Auto-populated driver employee ID on signup</li>
+            <li>UI improvements and shopping cart item quantity adjustment</li>
+        </ul>
+
+        <h3>Sprint 3 Completed</h3>
+        <ul>
+            <li>Password change/reset functionality</li>
+            <li>Payment system implementation</li>
+            <li>Automatic driver password generation</li>
+            <li>Research for secure image authentication</li>
+            <li>Testing & debugging</li>
+            <li>Home page styling</li>
+            <li>Purchase class implemented for stored transactions</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>👥 Team Members & Contributions</h2>
+
+        <div class="member">
+            <h3>Owen Miller</h3>
+            <p>
+                • Full user authentication system (Drivers, Customers, Admins) <br>
+                • Automatic driver password generation & email workflow <br>
+                • Payment system research & implementation <br>
+                • Shopping cart functionality (add/remove/update items) <br>
+                • Backend logic for product filtering and purchases <br>
+                • Trello planning & project structure setup <br>
+            </p>
+        </div>
+
+        <div class="member">
+            <h3>Member B</h3>
+            <p>
+                • UI layout and enhancements <br>
+                • Landing page → product page conversion <br>
+                • Cart icon, navigation bar updates <br>
+                • Assisted with checkout flow research <br>
+            </p>
+        </div>
+
+        <div class="member">
+            <h3>Member G</h3>
+            <p>
+                • Product management & admin features <br>
+                • Testing and debugging across all sprints <br>
+                • Implementing review system research <br>
+                • Assisted with image authentication & downloading functionality <br>
+            </p>
+        </div>
+
+        <div class="member">
+            <h3>Member N</h3>
+            <p>
+                • Styling across multiple templates <br>
+                • Auto-populate driver employee ID feature <br>
+                • Sprint 3 testing & verification <br>
+                • Fixing failing test cases and UI mismatches <br>
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>NFTrees Project — GitHub Pages Site</p>
+</footer>
+
+</body>
+</html>
+
